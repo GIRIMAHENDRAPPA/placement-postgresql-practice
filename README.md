@@ -1,1 +1,1 @@
-# placement-postgresql-practice
+# placement-postgresql
